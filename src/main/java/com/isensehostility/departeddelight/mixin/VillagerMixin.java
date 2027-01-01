@@ -18,10 +18,11 @@ abstract class VillagerMixin {
         }
     }
 
+    /** Also called on the client when a villager dies, where asking for its offers is an error. */
     @Inject(method = "resetSpecialPrices", at = @At("TAIL"))
     private void departeddelight$keepDiscount(CallbackInfo ci) {
         Villager self = (Villager) (Object) this;
-        if (Ghosts.isGhost(self)) {
+        if (!self.level().isClientSide() && Ghosts.isGhost(self)) {
             LastTrade.discount(self);
         }
     }

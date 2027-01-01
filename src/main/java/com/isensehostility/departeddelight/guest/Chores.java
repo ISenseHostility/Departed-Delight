@@ -31,6 +31,9 @@ import java.util.Comparator;
 
 /** What ghosts do all night, one step per second. */
 final class Chores {
+    /** How far guests may wander from their table, in blocks. */
+    private static final double HOME_RADIUS = 9.0;
+
     private Chores() {
     }
 
@@ -186,13 +189,19 @@ final class Chores {
         }
     }
 
+    /** Small walks around the table. A guest that strayed is called back, even if it was on its way elsewhere. */
     static void strollNear(LivingEntity ghost, BlockPos table) {
-        if (ghost instanceof PathfinderMob mob && mob.getNavigation().isDone() && mob.getRandom().nextInt(6) == 0) {
-            Vec3 goal = mob.distanceToSqr(Vec3.atCenterOf(table)) > 64
-                    ? Vec3.atBottomCenterOf(table) : LandRandomPos.getPos(mob, 5, 3);
-            if (goal != null) {
-                mob.getNavigation().moveTo(goal.x, goal.y, goal.z, 0.5);
-            }
+        if (!(ghost instanceof PathfinderMob mob)) {
+            return;
+        }
+        Vec3 goal = null;
+        if (mob.distanceToSqr(Vec3.atCenterOf(table)) > HOME_RADIUS * HOME_RADIUS) {
+            goal = Vec3.atBottomCenterOf(table);
+        } else if (mob.getNavigation().isDone() && mob.getRandom().nextInt(6) == 0) {
+            goal = LandRandomPos.getPos(mob, 5, 3);
+        }
+        if (goal != null) {
+            mob.getNavigation().moveTo(goal.x, goal.y, goal.z, 0.5);
         }
     }
 }

@@ -45,6 +45,21 @@
 
 There are four kinds of food: meals, snacks, drinks and sweets. Anything cooked in a Farmer's Delight cooking pot counts, so **dishes from other addons join in without any setup**.
 
+<p align="center">
+  <img src="branding/screenshots/feast_night.png" alt="Ghostly villagers and pets gather around a table full of feasts under the full moon" width="100%">
+</p>
+
+<table align="center">
+  <tr>
+    <td><img src="branding/screenshots/ghost_wolf.png" alt="A ghost wolf beside a Memorial Table with lit candles"></td>
+    <td><img src="branding/screenshots/ghost_farmer.png" alt="A ghost farmer standing in a wheat field at night"></td>
+  </tr>
+  <tr>
+    <td><img src="branding/screenshots/ghost_horse.png" alt="A player riding a ghost horse down a path at dusk"></td>
+    <td><img src="branding/screenshots/hungry_spirit.png" alt="Three hungry spirits raiding a pantry"></td>
+  </tr>
+</table>
+
 <p align="center"><img src="branding/header_the_guests.gif" alt="The guests" width="640"></p>
 
 <table align="center">

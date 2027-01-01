@@ -1,0 +1,25 @@
+{
+  "parent": "departeddelight:dinner_for_one_more",
+  "display": {
+    "icon": {
+      "item": "departeddelight:hungry_spirit_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.no_hard_feelings.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.no_hard_feelings.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

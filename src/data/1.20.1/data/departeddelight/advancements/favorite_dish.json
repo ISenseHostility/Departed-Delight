@@ -1,0 +1,25 @@
+{
+  "parent": "departeddelight:root",
+  "display": {
+    "icon": {
+      "item": "departeddelight:recipe_journal"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.favorite_dish.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.favorite_dish.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

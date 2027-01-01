@@ -1,0 +1,11 @@
+{
+  "values": [
+    {
+      "id": "#farmersdelight:sweets",
+      "required": false
+    },
+    "minecraft:cake",
+    "minecraft:cookie",
+    "minecraft:pumpkin_pie"
+  ]
+}

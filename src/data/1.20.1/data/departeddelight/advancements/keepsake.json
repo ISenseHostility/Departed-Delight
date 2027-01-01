@@ -1,0 +1,32 @@
+{
+  "parent": "departeddelight:root",
+  "display": {
+    "icon": {
+      "item": "departeddelight:collar"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.keepsake.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.keepsake.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "keepsake": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "departeddelight:keepsakes"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "keepsake"
+    ]
+  ]
+}

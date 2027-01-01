@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "WWW",
+    "PSP"
+  ],
+  "key": {
+    "C": "#minecraft:candles",
+    "W": "#minecraft:wool_carpets",
+    "P": "#minecraft:planks",
+    "S": "#minecraft:soul_fire_base_blocks"
+  },
+  "result": {
+    "id": "departeddelight:memorial_table",
+    "count": 1
+  }
+}

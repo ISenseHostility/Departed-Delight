@@ -1,0 +1,87 @@
+# Single source of truth for mod metadata and per-version dependencies.
+mod.id = "departeddelight"
+mod.name = "Departed Delight"
+mod.group = "com.isensehostility.departeddelight"
+mod.version = "1.0.0"
+mod.author = "ISenseHostility"
+mod.license = "MIT"
+mod.description = "A Farmer's Delight addon about cooking for the ones you have lost. Learn a favorite dish, keep a memento, and set a place at the table for a ghost."
+mod.repo = "https://github.com/ISenseHostility/departed-delight"
+mod.homepage = "https://www.curseforge.com/minecraft/mc-mods/departed-delight"
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.20.2"
+
+
+# --- 1.20.1 (LTS) ---------------------------------------------------------
+["1.20.1"]
+mod.lts = "true"
+mod.mc_releases = ["1.20.1"]
+
+[forge."1.20.1"]
+mod.mc_compat = "[1.20.1,1.20.2)"
+deps.forge = "1.20.1-47.1.106"
+deps.farmersdelight = "farmers-delight:1.20.1-1.3.4"
+
+[fabric."1.20.1"]
+mod.mc_compat = "1.20.1"
+deps.fabric_api = "0.92.13+1.20.1"
+deps.farmersdelight = "farmers-delight-refabricated:1.20.1-2.5.8"
+
+
+# --- 1.21.1 (LTS) ---------------------------------------------------------
+["1.21.1"]
+mod.lts = "true"
+mod.mc_releases = ["1.21.1"]
+
+[neoforge."1.21.1"]
+mod.mc_compat = "[1.21.1,1.21.2)"
+deps.neoforge = "21.1.219"
+deps.farmersdelight = "farmers-delight:1.21.1-1.3.5"
+
+[fabric."1.21.1"]
+mod.mc_compat = "1.21.1"
+deps.fabric_api = "0.116.19+1.21.1"
+deps.farmersdelight = "farmers-delight-refabricated:1.21.1-3.3.8"
+
+
+# --- 26.x (LTS) -----------------------------------------------------------
+# Farmer's Delight has no NeoForge release for 26.x yet, so it is optional there.
+["26.1"]
+mod.lts = "true"
+mod.mc_releases = ["26.1", "26.1.1", "26.1.2"]
+
+[fabric."26.1"]
+mod.mc_compat = ">=26.1 <26.2"
+deps.fabric_api = "0.155.5+26.1.2"
+deps.farmersdelight = "farmers-delight-refabricated:26.1-3.6.33"
+
+[neoforge."26.1"]
+mod.mc_compat = "[26.1,26.2)"
+deps.neoforge = "26.1.2.131"
+
+["26.3"]
+mod.lts = "true"
+mod.mc_releases = ["26.3"]
+
+[fabric."26.3"]
+mod.mc_compat = ">=26.3 <26.4"
+deps.fabric_api = "0.170.0+26.3"
+deps.farmersdelight = "farmers-delight-refabricated:26.3-3.6.33"
+
+[neoforge."26.3"]
+mod.mc_compat = "[26.3,26.4)"
+deps.neoforge = "26.3.0.120"
+
+["26.4"]
+mod.lts = "true"
+mod.mc_releases = ["26.4", "26.4.1"]
+
+[fabric."26.4"]
+mod.mc_compat = ">=26.4 <26.5"
+deps.fabric_api = "0.170.1+26.4.1"
+deps.farmersdelight = "farmers-delight-refabricated:26.4-3.6.33"
+
+[neoforge."26.4"]
+mod.mc_compat = "[26.4,26.5)"
+deps.neoforge = "26.4.1.10-beta"

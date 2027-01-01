@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "id": "departeddelight:memorial_table"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.root.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:block/soul_soil",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "departeddelight:memorial_table"
+          }
+        ]
+      }
+    },
+    "journal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "departeddelight:recipe_journal"
+          }
+        ]
+      }
+    },
+    "keepsake": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#departeddelight:keepsakes"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "table",
+      "journal",
+      "keepsake"
+    ]
+  ]
+}

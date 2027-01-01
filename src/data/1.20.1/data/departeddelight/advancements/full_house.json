@@ -1,0 +1,25 @@
+{
+  "parent": "departeddelight:dinner_for_one_more",
+  "display": {
+    "icon": {
+      "item": "minecraft:cake"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.full_house.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.full_house.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

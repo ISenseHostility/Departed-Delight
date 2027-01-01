@@ -1,0 +1,79 @@
+name: Publish to CurseForge
+
+# Only ever started by hand: Actions > Publish to CurseForge > Run workflow.
+# Needs the secret CURSEFORGE_TOKEN and the variable CURSEFORGE_PROJECT_ID. See "Releasing" in README.md.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Dry run (build and check everything, upload nothing)
+        type: boolean
+        default: true
+      release_type:
+        description: Release type
+        type: choice
+        options: [release, beta, alpha]
+        default: release
+      targets:
+        description: Targets, "all" or a list such as 1.21.1-neoforge,26.4-fabric
+        type: string
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      # Inputs reach the shell as variables, never as part of a command.
+      DRY_RUN: ${{ inputs.dry_run }}
+      RELEASE_TYPE: ${{ inputs.release_type }}
+      TARGETS: ${{ inputs.targets }}
+      CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Check settings and versions
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: python3 .github/scripts/publish_curseforge.py --preflight --targets "$TARGETS"
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            21
+            25
+
+      - uses: gradle/actions/setup-gradle@v5
+
+      - name: Build all versions
+        run: >-
+          ./gradlew build --stacktrace --max-workers=3
+          -Porg.gradle.java.installations.fromEnv=JAVA_HOME_17_X64,JAVA_HOME_21_X64,JAVA_HOME_25_X64
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: departed-delight-${{ inputs.dry_run && 'dry-run' || 'published' }}
+          path: |
+            versions/*/build/libs/*.jar
+            !versions/*/build/libs/*-sources.jar
+            !versions/*/build/libs/*-dev.jar
+          if-no-files-found: error
+
+      - name: Upload to CurseForge
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: |
+          publish=()
+          if [ "$DRY_RUN" = "false" ]; then publish+=(--publish); fi
+          python3 .github/scripts/publish_curseforge.py --targets "$TARGETS" --release-type "$RELEASE_TYPE" "${publish[@]}"

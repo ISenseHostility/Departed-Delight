@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "${license}"
+issueTrackerURL = "${repo}/issues"
+
+[[mods]]
+modId = "${id}"
+version = "${version}"
+displayName = "${name}"
+authors = "${author}"
+description = "${description}"
+displayURL = "${homepage}"
+logoFile = "assets/departeddelight/icon.png"
+logoBlur = false
+
+[[mixins]]
+config = "departeddelight.mixins.json"
+
+[[dependencies.departeddelight]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.departeddelight]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.departeddelight]]
+modId = "farmersdelight"
+type = "${fdtype}"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

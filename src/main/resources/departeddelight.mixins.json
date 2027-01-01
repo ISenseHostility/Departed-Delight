@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.isensehostility.departeddelight.mixin",${refmap}
+  "compatibilityLevel": "JAVA_${java}",
+  "mixins": [
+    "AbstractVillagerMixin",
+    "CreeperMixin",
+    "LivingEntityMixin",
+    "MobMixin",
+    "PlayerMixin",
+    "ServerPlayerMixin",
+    "ShoulderRidingEntityMixin",
+    "SitWhenOrderedToGoalMixin",
+    "VillagerMixin"
+  ],
+  "client": [
+    "client.HorseMarkingLayerMixin",
+    "client.LivingEntityRendererMixin",
+    "client.RenderLayerMixin"${renderstate}
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

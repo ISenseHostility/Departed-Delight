@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "departeddelight:block/memorial_table"
+    },
+    "facing=east": {
+      "model": "departeddelight:block/memorial_table",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "departeddelight:block/memorial_table",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "departeddelight:block/memorial_table",
+      "y": 270
+    }
+  }
+}

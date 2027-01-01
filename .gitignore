@@ -1,0 +1,20 @@
+# Gradle and Stonecutter
+.gradle/
+build/
+versions/*/run/
+run/
+
+# Python
+__pycache__/
+
+# Editors
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# macOS
+.DS_Store

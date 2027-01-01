@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": ["${author}"],
+  "contact": {
+    "homepage": "${homepage}",
+    "sources": "${repo}",
+    "issues": "${repo}/issues"
+  },
+  "license": "${license}",
+  "icon": "assets/departeddelight/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.isensehostility.departeddelight.platform.FabricEntry"],
+    "client": ["com.isensehostility.departeddelight.client.ClientSetup"]
+  },
+  "mixins": ["departeddelight.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "farmersdelight": "*",
+    "minecraft": "${minecraft}",
+    "java": ">=${java}"
+  }
+}

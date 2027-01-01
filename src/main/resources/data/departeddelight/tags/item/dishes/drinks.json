@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "#farmersdelight:drinks",
+      "required": false
+    },
+    "minecraft:honey_bottle",
+    "minecraft:milk_bucket"
+  ]
+}

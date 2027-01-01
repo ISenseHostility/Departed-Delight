@@ -1,0 +1,25 @@
+{
+  "parent": "departeddelight:keepsake",
+  "display": {
+    "icon": {
+      "id": "minecraft:candle"
+    },
+    "title": {
+      "translate": "advancements.departeddelight.dinner_for_one_more.title"
+    },
+    "description": {
+      "translate": "advancements.departeddelight.dinner_for_one_more.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ]
+}

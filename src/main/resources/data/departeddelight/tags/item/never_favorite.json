@@ -1,0 +1,14 @@
+{
+  "values": [
+    {
+      "id": "farmersdelight:kelp_roll_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cake_slice",
+      "required": false
+    },
+    "minecraft:milk_bucket",
+    "minecraft:dried_kelp"
+  ]
+}

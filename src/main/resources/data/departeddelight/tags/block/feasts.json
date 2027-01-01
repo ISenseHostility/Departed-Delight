@@ -1,0 +1,13 @@
+{
+  "values": [
+    {
+      "id": "#farmersdelight:feasts",
+      "required": false
+    },
+    {
+      "id": "#farmersdelight:pies",
+      "required": false
+    },
+    "minecraft:cake"
+  ]
+}

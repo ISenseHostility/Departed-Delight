@@ -213,6 +213,8 @@ Or only one version, and try it out:
 
 The jars end up in `versions/<version>-<loader>/build/libs/`.
 
+To play every version on a real server or client, see [`test`](test/README.md).
+
 <details>
 <summary><b>How the project is laid out</b></summary>
 
@@ -232,6 +234,8 @@ Run `"Reset active project"` before you commit.
 | `build.<loader>.gradle.kts` | One build script for each loader |
 | `branding` | All artwork, with the scripts that draw it |
 | `curseforge` | The project page |
+| `test` | Tests that play the mod on real servers and clients |
+| `releases.json` | What was uploaded to CurseForge for each version |
 
 </details>
 
